@@ -35,7 +35,6 @@ function AppContent() {
   return (
     <ScrollView
       className="flex-1 bg-slate-950"
-      contentContainerStyle={{ flexGrow: 1 }}
       style={{
         paddingTop: safeAreaInsets.top,
         paddingBottom: safeAreaInsets.bottom,
